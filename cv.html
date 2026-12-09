@@ -4,144 +4,25 @@
   <meta charset="UTF-8" />
   <title>Long Vu – Curriculum Vitae</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <style>
-    :root { --accent: #111; }
-    * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-      margin: 0;
-      padding: 2rem 1.5rem;
-      line-height: 1.5;
-      color: #111;
-      background: #f8f8f8;
-    }
-    .page {
-      max-width: 900px;
-      margin: 0 auto;
-      background: #fff;
-      padding: 2rem 2.5rem;
-      box-shadow: 0 0 20px rgba(0,0,0,0.06);
-    }
-    header {
-      padding-bottom: 0.75rem;
-      margin-bottom: 1.25rem;
-      border-bottom: 2px solid #eee;
-    }
-    h1 {
-      font-size: 2rem;
-      margin: 0 0 0.1rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-    .contact {
-      font-size: 0.95rem;
-      color: #444;
-    }
-    .contact span {
-      margin-right: 0.75rem;
-      white-space: nowrap;
-    }
-    .contact a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .contact a:hover { text-decoration: underline; }
-    h2 {
-      font-size: 1.05rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: #333;
-      margin: 1.2rem 0 0.5rem;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 0.25rem;
-    }
-    .item {
-      margin-bottom: 0.55rem;
-      font-size: 0.95rem;
-    }
-    .item-header {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      align-items: baseline;
-    }
-    .item-title { font-weight: 600; }
-    .item-role {
-      font-style: italic;
-      color: #444;
-    }
-    .item-meta {
-      font-size: 0.85rem;
-      color: #666;
-      white-space: nowrap;
-    }
-    .item-subtitle {
-      font-size: 0.95rem;
-      color: #444;
-    }
-    ul {
-      margin: 0.15rem 0 0.2rem 1.1rem;
-      padding: 0;
-      font-size: 0.95rem;
-    }
-    li { margin-bottom: 0.05rem; }
-    .inline-list {
-      list-style: none;
-      margin-left: 0;
-    }
-    .inline-list li { margin-bottom: 0.15rem; }
-    .references-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
-      font-size: 0.95rem;
-    }
-    .ref-block strong {
-      text-transform: none;
-      letter-spacing: 0.02em;
-    }
-    .ref-block em { font-style: italic; }
-
-    @media (max-width: 640px) {
-      body { padding: 1.5rem 1rem; }
-      .page {
-        padding: 1.5rem 1.25rem;
-        box-shadow: none;
-      }
-      .item-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .item-meta { white-space: normal; }
-      .contact span {
-        display: block;
-        margin-bottom: 0.2rem;
-      }
-    }
-
-    @media print {
-      body {
-        background: #fff;
-        padding: 0;
-      }
-      .page {
-        box-shadow: none;
-        margin: 0;
-        padding: 0.5in 0.7in;
-      }
-      a[href^="http"]::after { content: ""; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
   <div class="page">
     <header>
-      <h1>Long Vu</h1>
-      <div class="contact">
-        <span><a href="tel:+16317100987">(+1) 631-710-0987</a></span>
-        <span><a href="mailto:longvu.acad@gmail.com">longvu.acad@gmail.com</a></span> 
-        <span><a href="https://github.com/longvus">github.com/longvus</a></span>
-        <span><a href="https://longvus.github.io/aboutme/">About Me</a></span>
+      <img class="portrait" src="assets/photo.jpg" alt="Portrait of Long Vu" />
+      <div class="masthead">
+        <h1>Long Vu</h1>
+        <p class="tagline">Researcher</p>
+        <div class="contact">
+          <span><a href="tel:+16317100987">(+1) 631-710-0987</a></span>
+          <span><a href="mailto:longvu.acad@gmail.com">longvu.acad@gmail.com</a></span>
+          <span><a href="https://github.com/longvus">github.com/longvus</a></span>
+        </div>
+        <nav>
+          <a href="index.html">About</a>
+          <a href="cv.html" aria-current="page">Curriculum Vitae</a>
+          <a href="https://github.com/longvus">GitHub</a>
+        </nav>
       </div>
     </header>
 
@@ -167,7 +48,7 @@
           </div>
           <div class="item-meta">Aug 2026 – present</div>
         </div>
-        <div class="item-subtitle">Blacksburg, VA (Remote)</div>
+        <div class="item-subtitle">Remote</div>
       </div>
     </section>
 
@@ -186,7 +67,7 @@
       <div class="item">
         <div class="item-header">
           <div class="item-title">University of Illinois Urbana-Champaign</div>
-          <div class="item-meta">Apr 2025 – Dec 2025</div>
+          <div class="item-meta">April 2025 – Dec 2025</div>
         </div>
         <div class="item-subtitle">NetMath Program</div>
       </div>
@@ -196,8 +77,8 @@
           <div class="item-title">SUNY Korea – SUNY Stony Brook University</div>
           <div class="item-meta">Aug 2018 – Aug 2022</div>
         </div>
+        <div class="item-subtitle">Incheon, ROK – Stony Brook, NY</div>
         <div class="item-subtitle">B.S. in Applied Mathematics and Statistics</div>
-        <div class="item-subtitle">Incheon, ROK</div>
       </div>
     </section>
 
@@ -206,23 +87,49 @@
 
       <div class="item">
         <div class="item-header">
-          <div class="item-title">Cost-Aware Stopping for Freeze–Thaw Hyperparameter Optimization: When Does One-Step Lookahead Suffice?</div>
-          <div class="item-meta">Jan 2026 – Present</div>
+          <div class="item-title">Certified Look-Ahead Beyond Expected-Improvement for Cost-Aware Freeze–Thaw Bayesian Optimization</div>
+          <div class="item-meta">Preprint, 2026; <a href="https://arxiv.org/abs/2610.42085">earlier version</a></div>
         </div>
+        <div class="item-subtitle">Long Vu, Jongseong Brad Choi, Binoy Ravindran, Zhoulai Fu</div>
         <ul>
-          <li>Formulate freeze–thaw hyperparameter optimization as a cost-adjusted switching-and-stopping problem; derive a Bellman identity decomposing continuation value into one-step net Expected Improvement (EI) and a nonnegative downstream option value; prove EI stopping terminates and never underperforms stopping immediately.</li>
-          <li>Develop a certified two-step policy-improvement rule with rigorous Gaussian enclosures; use empirical evidence to quantify when one-step EI stopping is near-optimal and when deeper lookahead helps.</li>
+          <li>Give a closure condition under which cost-aware expected-improvement stopping is optimal, and bound the value of continuing past each stop with finite look-ahead.</li>
+          <li>Prove an exact identity splitting a plan’s promised-minus-realized gain into forecast errors; on 35 LCBench tasks, show look-ahead plans realize less than half their promised gain.</li>
+          <li>Certify plans by realized gain with a betting test valid for any forecaster, deploying look-ahead where it’s been proven to pay.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="item-header">
-          <div class="item-title">Expected-Improvement Stopping for Multi-Fidelity Bayesian Optimization: A Pandora’s Box Analysis</div>
-          <div class="item-meta">Jun 2025 – Present</div>
+          <div class="item-title">The Staged Pandora’s Box: Reservation Indices for Multi-Fidelity Bayesian Optimization</div>
+          <div class="item-meta"><a href="https://doi.org/10.48550/arXiv.2611.02722">Preprint, 2026</a></div>
         </div>
+        <div class="item-subtitle">Long Vu, Jongseong Brad Choi, Binoy Ravindran, Zhoulai Fu</div>
         <ul>
-          <li>Generalize Pandora's-box index theory to staged multi-fidelity evaluation with arbitrary collectable fidelities; derive a nested covered-call recursion and prove a reservation-index policy is Bellman-optimal when candidates are independent.</li>
-          <li>Characterize rung-wise EI stopping as a conservative index policy, derive an exact loss decomposition, and develop depth-<em>k</em> chase certificates that guarantee nondecreasing expected utility under a fixed surrogate; benchmark against index, knowledge-gradient, Hyperband, and successive-halving baselines.</li>
+          <li>Develop a staged Pandora’s-box framework for multi-fidelity evaluation; derive exact reservation indices and an optimal policy for independent candidates.</li>
+          <li>Establish exact policy-loss identities, and bound the regret of the recomputed index policy when candidates share information.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Exact Bellman Planning for Staged Search</div>
+          <div class="item-meta">Manuscript, 2026</div>
+        </div>
+        <div class="item-subtitle">Long Vu, Jongseong Brad Choi, Binoy Ravindran, Zhoulai Fu</div>
+        <ul>
+          <li>Compute optimal search and stopping policies in one backward Bellman pass over sampled evaluation paths, allowing correlated candidates and informative random costs.</li>
+          <li>Bound finite look-ahead error and benchmark rollout against exact optima across training runs, algorithm selection, and controller trials.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Policy Gradient Method for the Mean–Variance Portfolio Optimization Problem under Regime-Switching Dynamics</div>
+          <div class="item-meta">Manuscript, 2026</div>
+        </div>
+        <div class="item-subtitle">Long Vu, Tan H. Cao</div>
+        <ul>
+          <li>Derive a continuous-time policy-gradient identity and descent guarantees for regime-switching mean–variance portfolio optimization; develop an actor–critic method and validate it numerically.</li>
         </ul>
       </div>
     </section>
@@ -234,24 +141,13 @@
         <div class="item-header">
           <div>
             <div class="item-title">SciFeCap LLC</div>
-            <div class="item-role">Quantitative Researcher</div>
+            <div class="item-role">Research Intern, Quantitative Researcher</div>
           </div>
-          <div class="item-meta">Feb 2024 – Feb 2025</div>
+          <div class="item-meta">May 2023 – Aug 2023, Feb 2024 – Feb 2025</div>
         </div>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <div>
-            <div class="item-title">SciFeCap LLC</div>
-            <div class="item-role">Quantitative Research Intern</div>
-          </div>
-          <div class="item-meta">May 2023 – Aug 2023</div>
-        </div>
-        <div class="item-subtitle">New York, NY</div>
         <ul>
           <li>Developed short-maturity volatility-surface calibration methods using Rough and traditional Heston model.</li>
-          <li>Utilized Bayesian inference for stochastic volatility modeling.</li>
+          <li>Utilized Bayesian Inference (MCMC) for estimation of stochastic volatility model parameters.</li>
           <li>Numerically priced vanilla and path-dependent options with FFT and Crank–Nicolson finite-difference methods.</li>
           <li>Applied Bayesian Optimization to select option entry and roll strategies across strikes and maturities, optimizing risk-adjusted expected returns.</li>
         </ul>
@@ -261,7 +157,7 @@
     <section id="academic-interests">
       <h2>Academic Interests</h2>
       <ul class="inline-list">
-        <li><strong>General Topics:</strong> Bayesian Optimization, Bayesian Inference, Optimal Control, Partial Differential Equations, Numerical Methods</li>
+        <li><strong>General Topics:</strong> Bayesian Experimental Design, Bayesian Optimization, Sequential Decision-Making under Uncertainty, Stochastic Optimal Control, Learning-Based Control, Reinforcement Learning</li>
       </ul>
     </section>
 
@@ -282,11 +178,19 @@
       <h2>Extracurricular Activities</h2>
       <div class="item">
         <div class="item-header">
-          <div class="item-title">SUNY Korea, Stony Brook University</div>
+          <div class="item-title">Tutor at SUNY Korea, Stony Brook University</div>
           <div class="item-meta">Feb 2020 – Jun 2021</div>
         </div>
         <ul>
-          <li>Tutor for the class "Introduction to Business Statistics": topics cover probability, random variables, sampling techniques, confidence intervals, hypothesis testing, and regression.</li>
+          <li>For the class "Introduction to Business Statistics": topics cover probability, random variables, sampling techniques, confidence intervals, hypothesis testing, and regression.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Math Notes</div>
+        </div>
+        <ul>
+          <li>Followed CMU Math 36-752: Advanced Probability. Assignments are done independently, uploaded <a href="https://github.com/longvus/MeasureTheory">here</a>.</li>
         </ul>
       </div>
     </section>
@@ -295,7 +199,7 @@
       <h2>Skills</h2>
       <p>
         <strong>Programming Languages</strong> Python, C/C++, Git<br />
-        <strong>Computational and Learning Tools</strong> NumPy, SciPy, statsmodels, scikit-learn, PyTorch, CVXPY
+        <strong>Computational and Learning Tools</strong> NumPy, SciPy, statsmodels, scikit-learn, PyTorch, BoTorch, CVXPY
       </p>
     </section>
 
@@ -319,8 +223,20 @@
           State University of New York, Korea<br />
           <a href="mailto:tan.cao@stonybrook.edu">Email: tan.cao@stonybrook.edu</a>
         </div>
+
+        <div class="ref-block">
+          <strong>Dr. Jongseong Brad Choi</strong><br />
+          <em>Associate Professor</em><br />
+          Department of Mechanical Engineering<br />
+          State University of New York, Korea<br />
+          <a href="mailto:jongseong.choi@stonybrook.edu">Email: jongseong.choi@stonybrook.edu</a>
+        </div>
       </div>
     </section>
+    <footer>
+      <span>Incheon, Republic of Korea · SUNY Korea and Virginia Tech</span>
+      <span>Last updated December 2026</span>
+    </footer>
   </div>
 </body>
 </html>
