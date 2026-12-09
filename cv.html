@@ -4,161 +4,7 @@
   <meta charset="UTF-8" />
   <title>Long Vu – Curriculum Vitae</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <style>
-    :root {
-      --ink: #1f1f1f;
-      --muted: #5a5a5a;
-      --accent: #2b4c7e;
-      --rule: #d8d2c4;
-      --paper: #f4f1ea;
-      --card: #fffdf9;
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
-      margin: 0;
-      padding: 2.5rem 1.5rem;
-      line-height: 1.55;
-      color: var(--ink);
-      background: var(--paper);
-      background-image: linear-gradient(180deg, #ebe6da 0, var(--paper) 220px);
-    }
-    .page {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--card);
-      padding: 2.5rem 3rem 2.75rem;
-      border: 1px solid var(--rule);
-      border-top: 4px solid var(--accent);
-      box-shadow: 0 12px 30px rgba(40, 30, 10, 0.08);
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 2px; }
-    header {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      padding-bottom: 1.25rem;
-      margin-bottom: 1.5rem;
-      border-bottom: 1px solid var(--rule);
-      position: relative;
-    }
-    header::after {
-      content: "";
-      position: absolute;
-      left: 0; right: 0; bottom: -4px;
-      border-bottom: 1px solid var(--rule);
-    }
-    .portrait {
-      flex: 0 0 auto;
-      object-fit: cover;
-      object-position: 50% 12%;
-      border-radius: 6px;
-      border: 1px solid var(--rule);
-      box-shadow: 0 6px 18px rgba(40, 30, 10, 0.15);
-    }
-    .masthead { flex: 1 1 auto; min-width: 0; }
-    h1 {
-      font-size: 2.4rem;
-      font-weight: 400;
-      margin: 0 0 0.15rem;
-      letter-spacing: 0.04em;
-      line-height: 1.1;
-    }
-    .tagline {
-      font-style: italic;
-      color: var(--muted);
-      margin: 0 0 0.6rem;
-      font-size: 1.02rem;
-    }
-    .contact {
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-    .contact span { white-space: nowrap; }
-    .contact span + span::before {
-      content: "\00b7";
-      margin: 0 0.55rem;
-      color: var(--rule);
-    }
-    h2 {
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.2em;
-      color: var(--accent);
-      margin: 1.6rem 0 0.7rem;
-      padding-bottom: 0.3rem;
-      border-bottom: 1px solid var(--rule);
-      position: relative;
-    }
-    h2::after {
-      content: "";
-      position: absolute;
-      left: 0; bottom: -1px;
-      width: 2.5rem;
-      border-bottom: 2px solid var(--accent);
-    }
-    p { margin: 0.35rem 0; font-size: 1rem; }
-    .portrait { width: 110px; height: 130px; }
-    .item { margin-bottom: 0.8rem; font-size: 0.97rem; }
-    .item-header {
-      display: flex;
-      justify-content: space-between;
-      gap: 1rem;
-      align-items: baseline;
-    }
-    .item-title { font-weight: 600; }
-    .item-role { font-style: italic; color: var(--muted); }
-    .item-meta {
-      font-size: 0.9rem;
-      font-style: italic;
-      color: var(--muted);
-      white-space: nowrap;
-      text-align: right;
-    }
-    .item-subtitle { font-size: 0.95rem; color: var(--muted); }
-    ul {
-      margin: 0.25rem 0 0.3rem 1.15rem;
-      padding: 0;
-      font-size: 0.95rem;
-    }
-    li { margin-bottom: 0.12rem; padding-left: 0.15rem; }
-    li::marker { color: var(--accent); }
-    .inline-list { list-style: none; margin-left: 0; }
-    .inline-list li { margin-bottom: 0.15rem; }
-    .references-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.1rem;
-      font-size: 0.95rem;
-    }
-    .ref-block { line-height: 1.5; }
-    .ref-block strong { font-weight: 600; }
-    .ref-block em { font-style: italic; color: var(--muted); }
-
-    @media (max-width: 640px) {
-      body { padding: 1.25rem 0.9rem; }
-      .page { padding: 1.5rem 1.25rem 2rem; box-shadow: none; }
-      header { flex-direction: column; align-items: flex-start; gap: 1rem; }
-      .contact span { display: block; }
-      .contact span + span::before { content: none; }
-      h1 { font-size: 2rem; }
-    }
-
-    @media print {
-      body { background: #fff; padding: 0; }
-      .page { box-shadow: none; border: 0; margin: 0; padding: 0.5in 0.7in; }
-      .portrait { box-shadow: none; }
-      a { color: var(--ink); }
-      a[href^="http"]::after { content: ""; }
-    }
-    @media (max-width: 640px) {
-      .item-header { flex-direction: column; align-items: flex-start; }
-      .item-meta { white-space: normal; text-align: left; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
   <div class="page">
@@ -166,13 +12,17 @@
       <img class="portrait" src="assets/photo.jpg" alt="Portrait of Long Vu" />
       <div class="masthead">
         <h1>Long Vu</h1>
-        <p class="tagline">Curriculum Vitae</p>
+        <p class="tagline">Researcher · Bayesian optimization, sequential decision-making, and optimal stopping</p>
         <div class="contact">
           <span><a href="tel:+16317100987">(+1) 631-710-0987</a></span>
           <span><a href="mailto:longvu.acad@gmail.com">longvu.acad@gmail.com</a></span>
           <span><a href="https://github.com/longvus">github.com/longvus</a></span>
-          <span><a href="https://longvus.github.io/aboutme/">About Me</a></span>
         </div>
+        <nav>
+          <a href="index.html">About</a>
+          <a href="cv.html" aria-current="page">Curriculum Vitae</a>
+          <a href="https://github.com/longvus">GitHub</a>
+        </nav>
       </div>
     </header>
 
@@ -383,6 +233,10 @@
         </div>
       </div>
     </section>
+    <footer>
+      <span>Incheon, Republic of Korea · SUNY Korea and Virginia Tech</span>
+      <span>Last updated December 2026</span>
+    </footer>
   </div>
 </body>
 </html>
