@@ -5,61 +5,104 @@
   <title>Long Vu – Curriculum Vitae</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <style>
-    :root { --accent: #111; }
+    :root {
+      --ink: #1f1f1f;
+      --muted: #5a5a5a;
+      --accent: #2b4c7e;
+      --rule: #d8d2c4;
+      --paper: #f4f1ea;
+      --card: #fffdf9;
+    }
     * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
       margin: 0;
-      padding: 2rem 1.5rem;
-      line-height: 1.5;
-      color: #111;
-      background: #f8f8f8;
+      padding: 2.5rem 1.5rem;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--paper);
+      background-image: linear-gradient(180deg, #ebe6da 0, var(--paper) 220px);
     }
     .page {
       max-width: 900px;
       margin: 0 auto;
-      background: #fff;
-      padding: 2rem 2.5rem;
-      box-shadow: 0 0 20px rgba(0,0,0,0.06);
+      background: var(--card);
+      padding: 2.5rem 3rem 2.75rem;
+      border: 1px solid var(--rule);
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 12px 30px rgba(40, 30, 10, 0.08);
     }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 2px; }
     header {
-      padding-bottom: 0.75rem;
-      margin-bottom: 1.25rem;
-      border-bottom: 2px solid #eee;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--rule);
+      position: relative;
     }
+    header::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: -4px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .portrait {
+      flex: 0 0 auto;
+      object-fit: cover;
+      object-position: 50% 12%;
+      border-radius: 6px;
+      border: 1px solid var(--rule);
+      box-shadow: 0 6px 18px rgba(40, 30, 10, 0.15);
+    }
+    .masthead { flex: 1 1 auto; min-width: 0; }
     h1 {
-      font-size: 2rem;
-      margin: 0 0 0.1rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      font-size: 2.4rem;
+      font-weight: 400;
+      margin: 0 0 0.15rem;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+    .tagline {
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 0.6rem;
+      font-size: 1.02rem;
     }
     .contact {
       font-size: 0.95rem;
-      color: #444;
+      color: var(--muted);
     }
-    .contact span {
-      margin-right: 0.75rem;
-      white-space: nowrap;
+    .contact span { white-space: nowrap; }
+    .contact span + span::before {
+      content: "\00b7";
+      margin: 0 0.55rem;
+      color: var(--rule);
     }
-    .contact a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .contact a:hover { text-decoration: underline; }
-    .item-meta a, .item a { color: var(--accent); }
     h2 {
-      font-size: 1.05rem;
+      font-size: 0.9rem;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: #333;
-      margin: 1.2rem 0 0.5rem;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 0.25rem;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      margin: 1.6rem 0 0.7rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--rule);
+      position: relative;
     }
-    .item {
-      margin-bottom: 0.55rem;
-      font-size: 0.95rem;
+    h2::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -1px;
+      width: 2.5rem;
+      border-bottom: 2px solid var(--accent);
     }
+    p { margin: 0.35rem 0; font-size: 1rem; }
+    .portrait { width: 110px; height: 130px; }
+    .item { margin-bottom: 0.8rem; font-size: 0.97rem; }
     .item-header {
       display: flex;
       justify-content: space-between;
@@ -67,82 +110,69 @@
       align-items: baseline;
     }
     .item-title { font-weight: 600; }
-    .item-role {
-      font-style: italic;
-      color: #444;
-    }
+    .item-role { font-style: italic; color: var(--muted); }
     .item-meta {
-      font-size: 0.85rem;
-      color: #666;
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--muted);
       white-space: nowrap;
+      text-align: right;
     }
-    .item-subtitle {
-      font-size: 0.95rem;
-      color: #444;
-    }
+    .item-subtitle { font-size: 0.95rem; color: var(--muted); }
     ul {
-      margin: 0.15rem 0 0.2rem 1.1rem;
+      margin: 0.25rem 0 0.3rem 1.15rem;
       padding: 0;
       font-size: 0.95rem;
     }
-    li { margin-bottom: 0.05rem; }
-    .inline-list {
-      list-style: none;
-      margin-left: 0;
-    }
+    li { margin-bottom: 0.12rem; padding-left: 0.15rem; }
+    li::marker { color: var(--accent); }
+    .inline-list { list-style: none; margin-left: 0; }
     .inline-list li { margin-bottom: 0.15rem; }
     .references-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
+      gap: 1.1rem;
       font-size: 0.95rem;
     }
-    .ref-block strong {
-      text-transform: none;
-      letter-spacing: 0.02em;
-    }
-    .ref-block em { font-style: italic; }
+    .ref-block { line-height: 1.5; }
+    .ref-block strong { font-weight: 600; }
+    .ref-block em { font-style: italic; color: var(--muted); }
 
     @media (max-width: 640px) {
-      body { padding: 1.5rem 1rem; }
-      .page {
-        padding: 1.5rem 1.25rem;
-        box-shadow: none;
-      }
-      .item-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .item-meta { white-space: normal; }
-      .contact span {
-        display: block;
-        margin-bottom: 0.2rem;
-      }
+      body { padding: 1.25rem 0.9rem; }
+      .page { padding: 1.5rem 1.25rem 2rem; box-shadow: none; }
+      header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .contact span { display: block; }
+      .contact span + span::before { content: none; }
+      h1 { font-size: 2rem; }
     }
 
     @media print {
-      body {
-        background: #fff;
-        padding: 0;
-      }
-      .page {
-        box-shadow: none;
-        margin: 0;
-        padding: 0.5in 0.7in;
-      }
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; border: 0; margin: 0; padding: 0.5in 0.7in; }
+      .portrait { box-shadow: none; }
+      a { color: var(--ink); }
       a[href^="http"]::after { content: ""; }
+    }
+    @media (max-width: 640px) {
+      .item-header { flex-direction: column; align-items: flex-start; }
+      .item-meta { white-space: normal; text-align: left; }
     }
   </style>
 </head>
 <body>
   <div class="page">
     <header>
-      <h1>Long Vu</h1>
-      <div class="contact">
-        <span><a href="tel:+16317100987">(+1) 631-710-0987</a></span>
-        <span><a href="mailto:longvu.acad@gmail.com">longvu.acad@gmail.com</a></span>
-        <span><a href="https://github.com/longvus">github.com/longvus</a></span>
-        <span><a href="https://longvus.github.io/aboutme/">About Me</a></span>
+      <img class="portrait" src="assets/photo.jpg" alt="Portrait of Long Vu" />
+      <div class="masthead">
+        <h1>Long Vu</h1>
+        <p class="tagline">Curriculum Vitae</p>
+        <div class="contact">
+          <span><a href="tel:+16317100987">(+1) 631-710-0987</a></span>
+          <span><a href="mailto:longvu.acad@gmail.com">longvu.acad@gmail.com</a></span>
+          <span><a href="https://github.com/longvus">github.com/longvus</a></span>
+          <span><a href="https://longvus.github.io/aboutme/">About Me</a></span>
+        </div>
       </div>
     </header>
 
