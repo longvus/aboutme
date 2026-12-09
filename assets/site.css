@@ -128,20 +128,6 @@ p { margin: 0.35rem 0; font-size: 1rem; }
   max-width: 62ch;
 }
 .about p + p { margin-top: 0.8rem; }
-.buttons { margin-top: 1.6rem; }
-.btn {
-  display: inline-block;
-  padding: 0.5rem 1.1rem;
-  font-size: 0.95rem;
-  border: 1px solid var(--accent);
-  border-radius: 3px;
-  color: var(--accent);
-  margin-right: 0.6rem;
-  letter-spacing: 0.02em;
-}
-.btn:hover { background: var(--accent); color: #fff; text-decoration: none; }
-.btn.primary { background: var(--accent); color: #fff; }
-.btn.primary:hover { background: var(--accent-dark); }
 
 /* CV entries */
 .item { margin-bottom: 0.8rem; font-size: 0.97rem; }
@@ -209,7 +195,7 @@ footer {
   body { background: #fff; padding: 0; }
   .page { box-shadow: none; border: 0; margin: 0; padding: 0.5in 0.7in; }
   .portrait { box-shadow: none; }
-  nav, .buttons { display: none; }
+  nav { display: none; }
   a { color: var(--ink); }
   a[href^="http"]::after { content: ""; }
 }
