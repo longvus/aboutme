@@ -206,23 +206,40 @@
 
       <div class="item">
         <div class="item-header">
-          <div class="item-title">Cost-Aware Stopping for Freeze–Thaw Hyperparameter Optimization: When Does One-Step Lookahead Suffice?</div>
-          <div class="item-meta">Jan 2026 – Present</div>
+          <div class="item-title">Exact Bellman Planning for Staged Search</div>
+          <div class="item-meta">2026 – Present</div>
         </div>
+        <div class="item-subtitle">Preprint, in submission</div>
         <ul>
-          <li>Formulate freeze–thaw hyperparameter optimization as a cost-adjusted switching-and-stopping problem; derive a Bellman identity decomposing continuation value into one-step net Expected Improvement (EI) and a nonnegative downstream option value; prove EI stopping terminates and never underperforms stopping immediately.</li>
-          <li>Develop a certified two-step policy-improvement rule with rigorous Gaussian enclosures; use empirical evidence to quantify when one-step EI stopping is near-optimal and when deeper lookahead helps.</li>
+          <li>Give an exact Bellman solver (Lattice Bellman) for staged search under a finite law of complete evaluation paths, grouping scenarios that agree on all observed readings, bills included, at each vector of stage counts; one backward pass returns an optimal policy with random, observed bills and observation-only stages.</li>
+          <li>Prove the solver is polynomial for a fixed number of candidates while the continuation decision is NP-hard when that number grows, even at a common price; show that the ratio of score headroom to the smallest expected price controls lookahead truncation error, and that informative probes can force index rollout to look proportionally far ahead.</li>
+          <li>Across 756 sampled laws from recorded training runs (LCBench, HPO-RL-Bench), algorithm selection (ASlib), and controller trials, measure the planning loss of one-step EI, the reservation index, and rollout against the exact optimum; three-step rollout removes most of both losses.</li>
         </ul>
       </div>
 
       <div class="item">
         <div class="item-header">
-          <div class="item-title">Expected-Improvement Stopping for Multi-Fidelity Bayesian Optimization: A Pandora’s Box Analysis</div>
+          <div class="item-title">Certified Look-Ahead Beyond Expected-Improvement for Cost-Aware Freeze–Thaw Bayesian Optimization</div>
+          <div class="item-meta">Jan 2026 – Present</div>
+        </div>
+        <div class="item-subtitle">Submitted to AAAI 2027</div>
+        <ul>
+          <li>Formulate cost-aware freeze–thaw Bayesian optimization as an optimal stopping problem with a choice of candidates; prove that cost-aware Expected Improvement (EI) stopping is optimal whenever the set of EI stops is closed, and bound the value of continuing at each stop from below and above with fixed-depth look-ahead values.</li>
+          <li>Prove an exact identity decomposing the gap between a plan's promised and realized gain into the forecaster's errors along the plan. On 35 LCBench tasks, plans of up to three further increments realize less than half of what they promise, so acting on the promise loses utility except at low costs on small pools.</li>
+          <li>Certify a plan by its realized gain instead: a betting-martingale test on the forecaster's own training curves, valid for any forecaster, deploys look-ahead only where it pays.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">The Staged Pandora’s Box: Reservation Indices for Cost-Aware Staged Search</div>
           <div class="item-meta">Jun 2025 – Present</div>
         </div>
+        <div class="item-subtitle">With Jongseong Brad Choi, Binoy Ravindran, and Zhoulai Fu · arXiv preprint</div>
         <ul>
-          <li>Generalize Pandora's-box index theory to staged multi-fidelity evaluation with arbitrary collectable fidelities; derive a nested covered-call recursion and prove a reservation-index policy is Bellman-optimal when candidates are independent.</li>
-          <li>Characterize rung-wise EI stopping as a conservative index policy, derive an exact loss decomposition, and develop depth-<em>k</em> chase certificates that guarantee nondecreasing expected utility under a fixed surrogate; benchmark against index, knowledge-gradient, Hyperband, and successive-halving baselines.</li>
+          <li>Generalize Pandora’s-box index theory to staged search with arbitrary collectable stages; derive a nested covered-call recursion for the reservation index and prove the index policy, including its stop, is Bellman-optimal when candidates are independent.</li>
+          <li>Characterize EI stopping as a conservative index policy and derive an exact loss decomposition against the index; analyze the limits of the index under shared information and shared costs, and prove that exact planning is NP-hard when only prices carry information.</li>
+          <li>Benchmark the index against EI, knowledge-gradient, Hyperband, and successive-halving baselines on learning-curve data.</li>
         </ul>
       </div>
     </section>
